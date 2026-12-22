@@ -1,0 +1,5 @@
+# Planning scaffold only. No package, dependencies or build backend defined.
+# Finalize project metadata and dependency versions after discovery.
+[tool.mailpriority-planning]
+status = "discovery"
+implementation_enabled = false

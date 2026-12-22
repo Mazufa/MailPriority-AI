@@ -221,3 +221,30 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# MailPriority AI private runtime data
+.env.*
+!.env.example
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+*.db
+*.db-wal
+*.db-shm
+*.eml
+*.mbox
+*.pst
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+private/
+backups/
+local-data/
+runtime/
+config.local.*
+*.log
